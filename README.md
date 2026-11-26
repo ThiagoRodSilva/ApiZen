@@ -109,6 +109,7 @@ api = ApiZen(max_retries=5, timeout=15)
 ## 🤝 Contribuição
 
 Contribuições são bem-vindas! Sinta-se à vontade para abrir Issues ou Pull Requests no repositório oficial.
+Faça sua doação: https://www.asaas.com/000/c/9b2nv2240nk97l82
 
 ---
 
